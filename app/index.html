@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MDPeek</title>
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles/markdown.css" />
+  <link rel="stylesheet" href="./styles/hljs-github.css" media="(prefers-color-scheme: light)" />
+  <link rel="stylesheet" href="./styles/hljs-github-dark.css" media="(prefers-color-scheme: dark)" />
+  <script type="module" crossorigin src="./assets/index-yHwu-Ze5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CUO6qplW.css">
+<link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+<body>
+  <header id="toolbar">
+    <div class="brand"><span class="logo">M↑</span> MDPeek</div>
+    <nav class="seg" aria-label="View mode">
+      <button id="btn-preview" class="active" type="button">Preview</button>
+      <button id="btn-source" type="button">Source</button>
+    </nav>
+    <div class="right">
+      <span id="watch-dot" hidden title="Watching file for changes"></span>
+      <span id="file-name"></span>
+      <button id="btn-open" type="button">Open…</button>
+    </div>
+  </header>
+  <main>
+    <div id="dropzone">
+      <div class="dz-inner">
+        <div class="dz-logo">M↑</div>
+        <h1>MDPeek</h1>
+        <p>Drop a Markdown file anywhere, or</p>
+        <button id="btn-open-hero" type="button">Open a file…</button>
+        <p class="hint">
+          Tip: install this app (browser menu → Install MDPeek) and your
+          <code>.md</code> files can open directly in it.
+        </p>
+      </div>
+    </div>
+    <article class="markdown-body" id="content" hidden></article>
+    <pre id="source" hidden></pre>
+  </main>
+  <input type="file" id="file-input" accept=".md,.markdown,.mdown,.mkd,text/markdown,text/plain" hidden />
+</body>
+</html>
